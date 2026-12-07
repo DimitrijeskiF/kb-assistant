@@ -1,0 +1,37 @@
+NORTHWIND CLOUD - INTERNAL FAQ (exported from the wiki, plain text)
+
+Q: When do I get paid?
+A: On the 25th of each month, or the last working day before it.
+
+Q: How do I book a meeting room?
+A: In the calendar, add the room as a guest. Rooms on the 3rd floor in Skopje can be booked for a maximum of 2 hours.
+
+Q: Can I expense a co-working space?
+A: Only with a fully remote contract, up to 150 EUR per month, with manager approval.
+
+Q: Where do I find my payslip?
+A: In PeopleHub under Documents.
+
+Q: I forgot my VPN password.
+A: Use the self-service portal. See the VPN reset how-to.
+
+Q: How many days can I work from another country?
+A: See the Remote and Hybrid Work Policy.
+
+Q: Who approves software purchases?
+A: Below the monthly limit in the expense policy nobody needs to approve. Tools that process customer data always need a security review first.
+
+Q: What is the guest Wi-Fi password?
+A: It rotates weekly and is shown on the screen at reception.
+
+Q: Can I bring my dog to the office?
+A: In Berlin and Lisbon yes, on Fridays. In Skopje the building does not allow it.
+
+Q: How do I get production access?
+A: Open an access ticket after your first 30 days. Access is valid for 90 days.
+
+Q: Is there a gym benefit?
+A: Yes, 30 EUR per month, claimed through Spendly under the category Wellbeing.
+
+Q: Who do I tell if I am sick?
+A: Your manager, before 09:30 on the first day.

@@ -1,0 +1,15 @@
+All-hands, 24 September 2026 - rough notes (taken by Ivana, not reviewed)
+
+- Elena (CEO) opened, Q3 numbers good, 31 new customers, churn slightly up in the SMB segment, will come back to that in October
+- headcount: around 420 now, plan is 460 by mid 2027, mostly Customer Success and Platform
+- Lisbon office moving to a new building in January, same neighbourhood, more meeting rooms, details from Office team later
+- FINANCE (Marko): expense policy will be updated. meal limit while travelling goes from 45 to 55 EUR per day starting 1 January 2027. hotel limits stay the same. the policy document will be updated in December, until then the old limits apply!!
+- Marko also reminded everybody: 30 day deadline for expenses is real, too many late submissions in Q3, they will be rejected
+- question from the floor about first class train - Marko: only over 3 hours, as today
+- PEOPLE (Sara): the leave policy v3 is working well, carry over deadline 31 March, reminder that last year many people lost days. v2 rules do not apply any more, please stop quoting the old 22 days
+- Sara: thinking about raising the home office stipend, NOT decided, do not plan with it
+- ENGINEERING (Dejan): incident on 14 August, payments API down 47 minutes, cause was connection pool exhaustion after a retry storm, runbook updated since then. the pool limit stays at 200 for now, increasing it is being tested on staging
+- Dejan: on-call compensation under review for 2027, nothing changes this year
+- security: phishing test next month, please use the report button
+- Q&A: someone asked about four day week, Elena: not planned
+- next all-hands 26 November
